@@ -1,0 +1,31 @@
+feature,coefficient
+SeniorCitizen,0.07516020591468517
+tenure,-1.328235659876542
+MonthlyCharges,-0.6263727817819287
+TotalCharges,0.6350705543782933
+gender_Male,-0.03626790951273227
+Partner_Yes,0.004288578355533668
+Dependents_Yes,-0.05222745887702414
+PhoneService_Yes,-0.02569412518612724
+MultipleLines_No phone service,0.0256941251861269
+MultipleLines_Yes,0.16603878233524869
+InternetService_Fiber optic,0.6096120496477143
+InternetService_No,-0.07771772554790307
+OnlineSecurity_No internet service,-0.07771772554790307
+OnlineSecurity_Yes,-0.1589586281399583
+OnlineBackup_No internet service,-0.07771772554790307
+OnlineBackup_Yes,-0.050913125022799405
+DeviceProtection_No internet service,-0.07771772554790307
+DeviceProtection_Yes,0.042372179860428495
+TechSupport_No internet service,-0.07771772554790307
+TechSupport_Yes,-0.09479297630014104
+StreamingTV_No internet service,-0.07771772554790307
+StreamingTV_Yes,0.1310149936726492
+StreamingMovies_No internet service,-0.07771772554790307
+StreamingMovies_Yes,0.23847892349982772
+Contract_One year,-0.25213151231808045
+Contract_Two year,-0.6483333322577349
+PaperlessBilling_Yes,0.15186508854241412
+PaymentMethod_Credit card (automatic),-0.03149762835780329
+PaymentMethod_Electronic check,0.15181391599431335
+PaymentMethod_Mailed check,-0.02078265021203244
