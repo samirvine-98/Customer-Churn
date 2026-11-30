@@ -29,6 +29,17 @@ coeffs = pd.read_csv("coefficients.csv")
 
 ############   App Layout ##########################
 
+# Remove the streamlit widgets 
+st.markdown("""
+    <style>
+        #MainMenu {visibility: hidden;}
+        header {visibility: hidden;}
+        footer {visibility: hidden;}
+    </style>
+""", unsafe_allow_html=True)
+
+
+
 # Heading
 st.title('Customer Churn Example')
 st.write("This example uses the public Telco Customer Churn sample data set which contains data on ", len(df), "customers.")
