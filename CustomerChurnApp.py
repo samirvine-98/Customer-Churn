@@ -29,18 +29,36 @@ coeffs = pd.read_csv("coefficients.csv")
 
 ############   App Layout ##########################
 
-# Remove the streamlit widgets 
+# Hide Streamlit interface elements
 st.markdown("""
     <style>
-        #MainMenu {visibility: hidden;}
-        header {visibility: hidden;}
-        footer {visibility: hidden;}
-    </style>
-""", unsafe_allow_html=True)
+        /* Hide main menu */
+        #MainMenu {
+            visibility: hidden;
+        }
 
-st.markdown("""
-    <style>
+        /* Hide header */
+        header {
+            visibility: hidden;
+        }
+
+        /* Hide toolbar */
         [data-testid="stToolbar"] {
+            display: none !important;
+        }
+
+        /* Hide deploy button */
+        [data-testid="stDeployButton"] {
+            display: none !important;
+        }
+
+        /* Hide status widget */
+        [data-testid="stStatusWidget"] {
+            display: none !important;
+        }
+
+        /* Hide footer */
+        footer {
             visibility: hidden;
         }
     </style>
